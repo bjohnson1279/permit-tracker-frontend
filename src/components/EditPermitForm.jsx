@@ -1,5 +1,5 @@
 // src/components/EditPermitForm.js
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
 import { useQuery, useMutation } from '@apollo/client';
 import { GET_PERMIT_BY_ID } from '../graphql/queries';

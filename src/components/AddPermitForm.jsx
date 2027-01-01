@@ -1,5 +1,5 @@
 // src/components/AddPermitForm.js
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { useMutation } from '@apollo/client';
 import { ADD_PERMIT_MUTATION } from '../graphql/mutations';
 import { useNavigate } from 'react-router-dom'; // For redirection
