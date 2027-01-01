@@ -1,5 +1,4 @@
 // src/components/PermitList.js
-import React from 'react';
 import { useQuery, useMutation } from '@apollo/client';
 import { GET_PERMITS } from '../graphql/queries';
 import { DELETE_PERMIT_MUTATION } from '../graphql/mutations';
